@@ -1,0 +1,22 @@
+[project]
+name = "web-scrapper"
+version = "0.1.0"
+description = "On-demand AI-powered data engine (scrape -> AI -> insights)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-settings",
+  "python-dotenv",
+  "httpx",
+  "playwright",
+  "beautifulsoup4",
+  "lxml",
+  "feedparser",
+  "transformers",
+  "torch",
+  "sentence-transformers",
+  "numpy",
+  "tenacity"
+]

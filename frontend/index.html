@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Data Engine</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Data Engine</h1>
+
+    <div class="row">
+      <label for="task">Task</label>
+      <select id="task">
+        <option value="news">News Summarizer</option>
+        <option value="sentiment">Sentiment Analyzer</option>
+        <option value="jobs">Job Aggregator</option>
+        <option value="prices">Price Tracker</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <input id="query" type="text" placeholder="Ask about topic / keyword (e.g., AI news, iPhone reviews)" />
+      <button id="send">Send</button>
+    </div>
+
+    <pre id="output" class="output"> </pre>
+  </div>
+
+  <script>
+    // Default backend location for local development.
+    // Change this if you run FastAPI on a different host/port.
+    window.API_BASE_URL = "http://localhost:8000";
+  </script>
+  <script src="./app.js"></script>
+</body>
+</html>
