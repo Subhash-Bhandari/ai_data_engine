@@ -74,3 +74,11 @@ curl -s -X POST http://localhost:8000/api/prices/track \
 - First backend start may take time because Hugging Face model files are downloaded and cached.
 - Job and review discovery is best-effort; for stronger control you can extend the `seed_urls` fields in the request models.
 
+
+## To run the application
+
+- Backend
+  uvicorn backend.app.main:app --reload --port 8000
+- Frontend
+  python -m http.server 5173 --directory frontend
+
